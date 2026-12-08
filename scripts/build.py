@@ -356,7 +356,7 @@ def build():
         f"| `qa_host_species_unidentified` | {stats['qa_host_species_unidentified']:,} | Same, for the host |",
         f"| `qa_area_unresolved` | {stats['qa_area_unresolved']:,} | Area ID is blank or does not exist in `AREA` |",
         f"| `qa_reference_missing` | {stats['qa_reference_missing']:,} | Reference ID not found in `REFERENCES` |",
-        f"| `qa_entry_date_suspect` | {stats['qa_entry_date_suspect']:,} | Entry date before 1988 (the database started in 1988), probably a placeholder |",
+        f"| `qa_entry_date_suspect` | {stats['qa_entry_date_suspect']:,} | Entry date before 1988, when the database started (855 distinct dates in 1900–1904). Probably a date-conversion artefact; the true value is unknown |",
         f"| `qa_empty_record` | {stats['qa_empty_record']:,} | No reference and no host: probably an empty row in the original |",
         f"| `qa_duplicate_of` | {stats['qa_duplicate_of']:,} | Identical in every linked field to an earlier record (the ID given) |",
         "",

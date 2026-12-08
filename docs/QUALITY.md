@@ -38,7 +38,7 @@ Nothing is deleted. Each issue is a column in `records`, so it can be filtered.
 | `qa_host_species_unidentified` | 14,836 | Same, for the host |
 | `qa_area_unresolved` | 15 | Area ID is blank or does not exist in `AREA` |
 | `qa_reference_missing` | 78 | Reference ID not found in `REFERENCES` |
-| `qa_entry_date_suspect` | 23,212 | Entry date before 1988 (the database started in 1988), probably a placeholder |
+| `qa_entry_date_suspect` | 23,212 | Entry date before 1988, when the database started (855 distinct dates in 1900–1904). Probably a date-conversion artefact; the true value is unknown |
 | `qa_empty_record` | 65 | No reference and no host: probably an empty row in the original |
 | `qa_duplicate_of` | 934 | Identical in every linked field to an earlier record (the ID given) |
 

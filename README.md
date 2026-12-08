@@ -43,7 +43,7 @@ host (group, genus, name), locality, literature reference and page, remark, host
 `*_published_as` gives the name used in the original publication where the compilers recorded a synonym.
 
 **Nothing is deleted or overwritten.** Problems are marked in `qa_*` columns, so you can filter them:
-unidentified species (genus only), unresolved localities, missing references, placeholder entry dates, empty rows and exact duplicates.
+unidentified species (genus only), unresolved localities, missing references, impossible entry dates, empty rows and exact duplicates.
 The numbers are in [docs/QUALITY.md](docs/QUALITY.md).
 
 The original `Flag` field is kept as `nhm_flag`. Its meaning is not documented (≈33,000 records have `1`).

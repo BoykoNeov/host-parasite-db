@@ -32,14 +32,18 @@ jobs:
       - name: Quality report is up to date
         run: git diff --exit-code docs/QUALITY.md
 
+      # Only on manual runs: the outputs are ~400 MB and would quickly use up
+      # the Actions storage quota if uploaded on every push.
       - name: Upload build outputs
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4
         with:
           name: host-parasite-db
           path: build/
-          retention-days: 30
+          retention-days: 7
 
       - name: Assemble site
+        if: github.event_name == 'workflow_dispatch' && inputs.deploy
         run: |
           mkdir -p _site
           cp site/* _site/
