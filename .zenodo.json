@@ -1,0 +1,21 @@
+{
+  "upload_type": "dataset",
+  "title": "Host-Parasite DB: a community-maintained continuation of the NHM Host-Parasite database",
+  "description": "<p>A community-maintained continuation of the Host-Parasite database compiled at the Natural History Museum, London, by David I. Gibson, Eileen Harris, Rodney Bray and Charles Hussey (<a href=\"https://doi.org/10.5519/nplk7c5u\">doi:10.5519/nplk7c5u</a>).</p><p>237,486 host&ndash;parasite records for helminths (acanthocephalans, cestodes, monogeneans, nematodes, trematodes, turbellarians) and their vertebrate and invertebrate hosts, extracted from more than 27,000 publications (entered 1988&ndash;2004). This archive contains the unmodified 2022 NHM export, a build script that produces SQLite and CSV versions with IDs resolved to names, and a data-quality report. Nothing in the original is deleted or overwritten: known problems are marked in qa_* columns.</p><p>Not affiliated with or endorsed by the Natural History Museum. Please also cite the original dataset.</p>",
+  "creators": [
+    {"name": "Host-Parasite DB contributors"}
+  ],
+  "contributors": [
+    {"name": "Gibson, David I.", "type": "DataCollector", "affiliation": "Natural History Museum, London"},
+    {"name": "Harris, Eileen", "type": "DataCollector", "affiliation": "Natural History Museum, London"},
+    {"name": "Bray, Rodney", "type": "DataCollector", "affiliation": "Natural History Museum, London"},
+    {"name": "Hussey, Charles", "type": "DataCollector", "affiliation": "Natural History Museum, London"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["parasites", "helminths", "host-parasite associations", "biodiversity", "species interactions"],
+  "related_identifiers": [
+    {"identifier": "10.5519/nplk7c5u", "relation": "isDerivedFrom", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "https://boykoneov.github.io/host-parasite-db/", "relation": "isDocumentedBy", "resource_type": "other", "scheme": "url"}
+  ]
+}
