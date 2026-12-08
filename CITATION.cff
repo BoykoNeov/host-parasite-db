@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  If you use this data, please cite the original NHM dataset (see references)
+  and this repository.
+title: "Host-Parasite DB: a community-maintained continuation of the NHM Host-Parasite database"
+type: dataset
+authors:
+  - name: "Host-Parasite DB contributors"
+license: CC-BY-4.0
+keywords:
+  - parasites
+  - helminths
+  - host-parasite associations
+  - biodiversity
+references:
+  - type: dataset
+    title: "Host-Parasite database"
+    authors:
+      - family-names: Gibson
+        given-names: David I.
+      - family-names: Harris
+        given-names: Eileen
+      - family-names: Bray
+        given-names: Rodney
+      - family-names: Hussey
+        given-names: Charles
+    publisher:
+      name: "Natural History Museum, London"
+    year: 2022
+    doi: 10.5519/nplk7c5u
+    url: "https://data.nhm.ac.uk/dataset/host-parasite-database"

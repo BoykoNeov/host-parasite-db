@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Host-Parasite DB</title>
+<style>
+  body { font: 16px/1.55 system-ui, sans-serif; max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem; color: #1b1b1b; }
+  h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+  .sub { color: #555; margin-top: 0; }
+  a.button { display: inline-block; padding: .7rem 1.1rem; background: #1f5f8b; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 600; margin: .3rem .4rem .3rem 0; }
+  a.button.secondary { background: #e8eef3; color: #1f5f8b; }
+  .note { background: #f6f6f4; border-left: 3px solid #b9b39c; padding: .75rem 1rem; font-size: .93rem; }
+  code { background: #f0f0f0; padding: 0 .25rem; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Host-Parasite DB</h1>
+<p class="sub">A community-maintained continuation of the NHM Host-Parasite database</p>
+
+<p>237,486 records of helminth parasites and their hosts (fish, birds, mammals, reptiles and amphibians, invertebrates),
+extracted from more than 27,000 publications. Compiled at the Natural History Museum, London, by
+David I. Gibson, Eileen Harris, Rodney Bray and Charles Hussey
+(<a href="https://doi.org/10.5519/nplk7c5u">doi:10.5519/nplk7c5u</a>).</p>
+
+<p>
+  <a class="button" id="browse" href="#">Search the records</a>
+  <a class="button secondary" id="refs" href="#">Search references</a>
+  <a class="button secondary" id="repo" href="#">Source &amp; downloads</a>
+</p>
+
+<p class="note">Search runs entirely in your browser (<a href="https://lite.datasette.io/">Datasette Lite</a>).
+The first load downloads about 90 MB, so give it a moment.
+Names are as originally published (1988–2004) and have not been updated to current taxonomy.
+Columns starting with <code>qa_</code> mark known data problems.</p>
+
+<p class="note">Not affiliated with or endorsed by the Natural History Museum.
+Original data CC-BY (NHM); additions CC-BY 4.0. Please cite the original dataset.</p>
+
+<script>
+  // Works under any repository name or custom domain.
+  const base = new URL('.', location.href).href;
+  const lite = 'https://lite.datasette.io/?url=' + encodeURIComponent(base + 'host_parasite_web.sqlite')
+             + '&metadata=' + encodeURIComponent(base + 'metadata.json');
+  document.getElementById('browse').href = lite + '#/host_parasite_web/records';
+  document.getElementById('refs').href = lite + '#/host_parasite_web/refs';
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/);
+  const repo = location.pathname.split('/').filter(Boolean)[0];
+  document.getElementById('repo').href = m && repo ? `https://github.com/${m[1]}/${repo}` : 'https://github.com/';
+</script>
+</body>
+</html>

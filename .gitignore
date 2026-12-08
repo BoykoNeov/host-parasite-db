@@ -1,0 +1,15 @@
+# Build outputs: regenerate with `python scripts/build.py`
+build/
+
+# Wrapper zips and manifest from the NHM portal download (the originals are in raw/)
+downloads/
+
+# Extracted copies of the raw zips
+raw/**/*.csv
+raw/**/*.sql
+raw/**/project-host-parasites-*/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

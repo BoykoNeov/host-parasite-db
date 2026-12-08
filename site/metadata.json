@@ -1,0 +1,20 @@
+{
+  "title": "Host-Parasite DB",
+  "description_html": "Community-maintained continuation of the NHM Host-Parasite database (Gibson, Harris, Bray &amp; Hussey). 237,486 helminth–host records. Not affiliated with or endorsed by the Natural History Museum. <code>qa_*</code> columns mark known data problems; nothing has been removed.",
+  "license": "Original data CC-BY (NHM); additions CC-BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "NHM Data Portal, doi:10.5519/nplk7c5u",
+  "source_url": "https://doi.org/10.5519/nplk7c5u",
+  "databases": {
+    "host_parasite_web": {
+      "tables": {
+        "records": {
+          "description": "One row per host–parasite record. Names are as originally published (1988–2004), not updated to current taxonomy.",
+          "facets": ["parasite_group", "host_group", "host_status"]
+        },
+        "areas": {"label_column": "name"},
+        "refs": {"label_column": "citation"}
+      }
+    }
+  }
+}
