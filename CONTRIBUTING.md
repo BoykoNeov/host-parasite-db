@@ -12,8 +12,4 @@ Open an issue with the `record_id`, what is wrong and the source that shows it.
 
 ## Planned work
 
-- [ ] Match parasite and host names to current taxonomy (GBIF Backbone / WoRMS), stored alongside the original names
-- [ ] Find out what the original `Flag` and `DESCR` fields mean (ask the compilers)
-- [ ] Add DOIs to references where they exist
-- [ ] A template for new records published after 2004
-- [ ] Export to GloBI / Darwin Core interaction format
+See [docs/PLAN.md](docs/PLAN.md): proposed improvements with IDs, effort and dependencies.
